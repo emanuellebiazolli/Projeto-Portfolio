@@ -1,24 +1,56 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Listar turma</title>
+    <title>Listar turmas</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <header>
-    <img src="" alt="">
-    <nav>
-      <ul class="menu-lista">
-        <li><a href="cadastroturma.html" class="ativo">Cadastro Turma</a></li>
-        <li><a href="cadastroaluno.html">Cadastro Aluno</a></li>
-        <li><a href="listaraluno.html">Listar Aluno</a></li>
-        <li><a href="listarturma.html">Listar Turma</a></li>
-        <li><a href="telaluno.html"></a>Tela Aluno</li>
-        <li><a href="telaprojeto.html">Listar agendamentos</a></li>
-        <li><a href="indexturma.html">Sair</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header>
+        <strong class="logo">Portfólio</strong>
+        <nav>
+            <ul class="menu-lista">
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="cadastroturma.html">Cadastro Turma</a></li>
+                <li><a href="cadastroaluno.html">Cadastro Aluno</a></li>
+                <li><a href="cadastroprojeto.html">Cadastro Projeto</a></li>
+                <li><a href="listarturma.html" class="ativo">Listar Turma</a></li>
+                <li><a href="listaraluno.html">Listar Aluno</a></li>
+                <li><a href="listarprojeto.html">Listar Projeto</a></li>
+                <li><a href="indexsair.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grande">
+        <h1>Turmas</h1>
+
+        <div class="tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Nome</th>
+                        <th>Ano</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>1DTM</td>
+                        <td>2026</td>
+                        <td>
+                            <a href="cadastroturma.html">✏️</a>
+                            <button type="button">🗑️</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
 </body>
 </html>

@@ -1,60 +1,49 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tela de projetos/projetos</title>
+    <title>Detalhes do projeto</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Prata&display=swap" rel="stylesheet">
 </head>
-<body>
-      <header>
-    <img src="" alt="">
-    <nav>
-      <ul class="menu-lista">
-        <li><a href="paginainicial" class="ativo">Página Inicial</a></li>
-        <li><a href="cadastrocliente.html">Cadastro Clientes</a></li>
-        <li><a href="cadastroveiculo.html">Cadastro Veículos</a></li>
-        <li><a href="agendamento.html">Agendamentos</a></li>
-        <li><a href="listarcliente.html">Listar clientes</a></li>
-        <li><a href="listaragendamento.html">Listar agendamentos</a></li>
-        <li><a href="index.html">Sair</a></li>
-         <main>
-    <h1>Painel Principal</h1>
+<body class="portfolio">
 
-    <div class="grid-caixas">
-      <a href="cadastrocliente.html" class="caixa-menu">
-        <h2>Cadastro Clientes</h2>
-        <p>Cadastre novos clientes no sistema</p>
-      </a>
+<header>
+    <strong class="nome">Emanuelle Ananias Biazolli</strong>
+    <details class="menu">
+        <summary>Menu ☰</summary>
+        <nav>
+            <a href="menu.html">Início</a>
+            <a href="portfolio.html">Portfólio</a>
+            <a href="cadastroturma.html">Cadastrar turma</a>
+            <a href="cadastroaluno.html">Cadastrar aluno</a>
+            <a href="cadastroprojeto.html">Cadastrar projeto</a>
+            <a href="listarturma.html">Listar turmas</a>
+            <a href="listaraluno.html">Listar alunos</a>
+            <a href="listarprojeto.html">Listar projetos</a>
+            <a href="indexsair.html">Sair</a>
+        </nav>
+    </details>
+</header>
 
-      <a href="cadastroveiculo.html" class="caixa-menu">
-        <h2>Cadastro Veículos</h2>
-        <p>Registre novos veículos</p>
-      </a>
+<section class="conteudo">
+    <h1>Projeto mecânica</h1>
 
-      <a href="agendamento.html" class="caixa-menu">
-        <h2>Agendamentos</h2>
-        <p>Crie novos agendamentos</p>
-      </a>
-
-      <a href="listarcliente.html" class="caixa-menu">
-        <h2>Listar Clientes</h2>
-        <p>Consulte a lista de clientes</p>
-      </a>
-
-      <a href="listaragendamento.html" class="caixa-menu">
-        <h2>Listar Agendamentos</h2>
-        <p>Veja todos os agendamentos</p>
-      </a>
-
-      <a href="index.html" class="caixa-menu sair">
-        <h2>Sair</h2>
-        <p>Encerrar a sessão do sistema</p>
-      </a>
+    <div class="grade">
+        <article>
+            <img src="mecanica.png" alt="Projeto mecânica">
+            <h3>Descrição</h3>
+            <p>Site para oficina, com login, agendamento e listagem de serviços.</p>
+            <h3>Tecnologias</h3>
+            <p>HTML, CSS, C# e SQL Server.</p>
+            <a href="#" class="pill">Acessar projeto</a>
+        </article>
     </div>
-  </main>
-      </ul>
-    </nav>
-  </header>
-    
+
+    <a href="listarprojeto.html" class="link">Voltar aos projetos</a>
+</section>
+
 </body>
 </html>
