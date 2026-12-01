@@ -1,34 +1,37 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
-    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Prata&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="portfolio">
+<body>
 
-<main>
-    <h1>Bem-vindo!</h1>
-    <h2>Login</h2>
+<header>
 
+    <nav>
+        <a href="menu.html">Início</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="cadastrousuario.html">Criar conta</a>
+    </nav>
+</header>
+
+<main class="caixa-form">
+    <h1>Login</h1>
     <form action="menu.html">
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="email">E-mail</label>
             <input type="email" id="email" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="senha">Senha</label>
             <input type="password" id="senha" required>
         </div>
-
         <button type="submit">Entrar</button>
     </form>
-
-    <a href="cadastrousuario.html" class="link">Criar uma conta</a>
+    <a href="cadastrousuario.html" class="link-voltar">Criar uma conta</a>
 </main>
 
 </body>

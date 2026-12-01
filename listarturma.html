@@ -1,56 +1,47 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Listar turmas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Prata&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <strong class="logo">Portfólio</strong>
-        <nav>
-            <ul class="menu-lista">
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="cadastroturma.html">Cadastro Turma</a></li>
-                <li><a href="cadastroaluno.html">Cadastro Aluno</a></li>
-                <li><a href="cadastroprojeto.html">Cadastro Projeto</a></li>
-                <li><a href="listarturma.html" class="ativo">Listar Turma</a></li>
-                <li><a href="listaraluno.html">Listar Aluno</a></li>
-                <li><a href="listarprojeto.html">Listar Projeto</a></li>
-                <li><a href="indexsair.html">Sair</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main class="grande">
-        <h1>Turmas</h1>
+<header>
+    <p class="nome">Emanuelle Ananias Biazolli</p>
+    <nav>
+        <a href="menu.html">Início</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="cadastroturma.html">Cadastrar turma</a>
+        <a href="cadastroaluno.html">Cadastrar aluno</a>
+        <a href="cadastroprojeto.html">Cadastrar projeto</a>
+        <a href="listarturma.html">Listar turmas</a>
+        <a href="listaraluno.html">Listar alunos</a>
+        <a href="listarprojeto.html">Listar projetos</a>
+        <a href="indexsair.html">Sair</a>
+    </nav>
+</header>
 
-        <div class="tabela">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Id</th>
-                        <th>Nome</th>
-                        <th>Ano</th>
-                        <th>Ações</th>
-                    </tr>
-                </thead>
+<section>
+    <h2>Turmas</h2>
+    <table>
+        <thead>
+            <th>Id</th>
+            <th>Nome</th>
+            <th>Ano</th>
+            <th>Ações</th>
+        </thead>
+        <td>1</td>
+        <td>1DTM</td>
+        <td>2026</td>
+        <td>
+            <a href="cadastroturma.html" class="acao">Editar</a>
+            <a href="listarturma.html" class="acao excluir">Excluir</a>
+        </td>
+    </table>
+</section>
 
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>1DTM</td>
-                        <td>2026</td>
-                        <td>
-                            <a href="cadastroturma.html">✏️</a>
-                            <button type="button">🗑️</button>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </main>
 </body>
 </html>

@@ -1,72 +1,59 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro de aluno</title>
-    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Prata&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="portfolio">
+<body>
 
 <header>
-    <strong class="nome">Emanuelle Ananias Biazolli</strong>
-    <details class="menu">
-        <summary>Menu ☰</summary>
-        <nav>
-            <a href="menu.html">Início</a>
-            <a href="portfolio.html">Portfólio</a>
-            <a href="cadastroturma.html">Cadastrar turma</a>
-            <a href="cadastroaluno.html">Cadastrar aluno</a>
-            <a href="cadastroprojeto.html">Cadastrar projeto</a>
-            <a href="listarturma.html">Listar turmas</a>
-            <a href="listaraluno.html">Listar alunos</a>
-            <a href="listarprojeto.html">Listar projetos</a>
-            <a href="indexsair.html">Sair</a>
-        </nav>
-    </details>
+    <nav>
+        <a href="menu.html">Início</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="cadastroturma.html">Cadastrar turma</a>
+        <a href="cadastroaluno.html">Cadastrar aluno</a>
+        <a href="cadastroprojeto.html">Cadastrar projeto</a>
+        <a href="listarturma.html">Listar turmas</a>
+        <a href="listaraluno.html">Listar alunos</a>
+        <a href="listarprojeto.html">Listar projetos</a>
+        <a href="indexsair.html">Sair</a>
+    </nav>
 </header>
 
-<main class="form">
+<main class="caixa-form">
     <h1>Cadastro de aluno</h1>
-
     <form action="listaraluno.html">
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="nome">Nome</label>
             <input type="text" id="nome" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="turma">Id da turma</label>
             <input type="number" id="turma" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="quem">Quem é você?</label>
-            <textarea id="quem" rows="3" required></textarea>
+            <input type="text" id="quem" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="areas">Áreas de atuação</label>
-            <textarea id="areas" rows="2" required></textarea>
+            <input type="text" id="areas" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="tecnologias">Tecnologias</label>
             <input type="text" id="tecnologias" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="habilidades">Habilidades</label>
             <input type="text" id="habilidades" required>
         </div>
-
-        <div class="inputGroup">
+        <div class="grupo">
             <label for="ferramentas">Ferramentas</label>
             <input type="text" id="ferramentas" required>
         </div>
-
         <button type="submit">Cadastrar aluno</button>
     </form>
 </main>

@@ -1,5 +1,3 @@
-
-/* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
@@ -13,570 +11,281 @@ html {
 
 body {
     background: #4d0303;
-    min-height: 100vh;
-    color: white;
-}
-
-/* MENU */
-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 20px 40px;
-    background: #262626;
-}
-
-.logo {
-    font-size: 24px;
-    color: #b98c8c;
-}
-
-.menu-lista {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    list-style: none;
-}
-
-.menu-lista a {
-    display: block;
-    padding: 10px 15px;
-    border-radius: 12px;
-    color: white;
-    text-decoration: none;
-    transition: .3s;
-}
-
-.menu-lista a:hover,
-.menu-lista a.ativo {
-    background: #4d0303;
-    box-shadow: inset 3px 3px 6px #280101,
-                inset -3px -3px 6px #690505;
-}
-
-/* TELAS */
-main {
-    width: 90%;
-    max-width: 450px;
-    margin: 60px auto;
-    padding: 30px;
-    background: #641010;
-    border-radius: 25px;
-    box-shadow: 10px 10px 20px #280101,
-                -10px -10px 20px #700808;
-    text-align: center;
-}
-
-main.grande {
-    max-width: 1100px;
-}
-
-main.form {
-    text-align: left;
-}
-
-h1 {
-    margin-bottom: 20px;
-    color: #b98c8c;
-}
-
-label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
-}
-
-.inputGroup {
-    margin-bottom: 18px;
-}
-
-/* CAMPOS */
-input, textarea {
-    width: 100%;
-    padding: 13px;
-    border: none;
-    border-radius: 12px;
-    background: #4d0303;
-    color: white;
-    box-shadow: inset 4px 4px 8px #280101,
-                inset -4px -4px 8px #690505;
-}
-
-input:focus,
-textarea:focus {
-    outline: 2px solid #b98c8c;
-}
-
-/* BOTÕES */
-button, .botao {
-    display: block;
-    width: 100%;
-    margin-top: 15px;
-    padding: 13px;
-    border: none;
-    border-radius: 12px;
-    background: #4d0303;
-    color: white;
-    font-weight: bold;
-    text-decoration: none;
-    cursor: pointer;
-    box-shadow: 5px 5px 10px #280101,
-                -5px -5px 10px #690505;
-    transition: .3s;
-}
-
-button:hover,
-.botao:hover {
-    background: #7a0a0a;
-}
-
-.link {
-    display: block;
-    margin-top: 15px;
-    color: #d5aaaa;
-    text-align: center;
-}
-
-/* TABELAS */
-.tabela {
-    overflow-x: auto;
-    margin-top: 20px;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th, td {
-    padding: 14px;
-    border: 1px solid #8a4141;
-    text-align: left;
-}
-
-th {
-    background: #4d0303;
-    color: white;
-}
-
-td a {
-    color: #d5aaaa;
-    text-decoration: none;
-}
-
-td button {
-    width: auto;
-    padding: 5px;
-    background: transparent;
-    box-shadow: none;
-}
-
-/* CARDS DO SISTEMA */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-}
-
-article {
-    padding: 22px;
-    border-radius: 20px;
-    background: #641010;
-    box-shadow: 7px 7px 14px #280101,
-                -7px -7px 14px #700808;
+    color: #ffffff;
     line-height: 1.6;
 }
 
-article img {
-    width: 100%;
-    border-radius: 12px;
-    margin-bottom: 15px;
-}
-
-/* LOGIN E CADASTRO */
-body.entrada {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.login {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-.marca {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 300px;
-    height: 300px;
-    border-radius: 25px;
-    background: #641010;
-    color: #b98c8c;
-    font-size: 32px;
-    font-weight: bold;
-    box-shadow: 10px 10px 20px #280101,
-                -10px -10px 20px #700808;
-}
-
-.login main {
-    width: 340px;
-    margin: 0;
-}
-
-/* PORTFÓLIO */
-body.portfolio {
-    background: #4d0303;
-    color: white;
-    font-family: "Poppins", sans-serif;
-    line-height: 1.6;
-}
-
-.portfolio a {
+a {
     color: inherit;
     text-decoration: none;
 }
 
-.portfolio section {
-    min-height: 100vh;
-    border-bottom: 5px solid #6b1717;
-}
 
-.portfolio header {
+header {
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    justify-content: flex-start;
-    gap: 20px;
-    min-height: 70px;
-    padding: 15px 4%;
-    background: transparent;
+    gap: 16px;
+    padding: 18px 4%;
     border-bottom: 1px solid #ffffff22;
 }
 
-.portfolio .nome {
-    padding-right: 80px;
+.nome {
     font-family: "Prata", serif;
-    font-size: 28px;
+    font-size: 24px;
     color: #b98c8c;
 }
 
-/* MENU DO PORTFÓLIO */
-.portfolio .menu {
-    position: fixed;
-    top: 25px;
-    right: 4%;
-    z-index: 10;
-    font-weight: bold;
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 14px;
 }
 
-.portfolio .menu summary {
-    cursor: pointer;
+nav a:hover {
+    color: #b98c8c;
+}
+
+
+section {
+    padding: 48px 4%;
+    border-bottom: 2px solid #6b1717;
+}
+
+h1, h2 {
+    font-family: "Prata", serif;
+    font-weight: 400;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.pill {
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background: #f6f1f1;
+    color: #4d0303;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+
+
+.capa {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.capa h1 {
+    font-size: 64px;
+    line-height: 1.05;
+}
+
+.capa img {
+    width: 220px;
+    height: 270px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 14px;
+    border: 1px solid #8a4141;
+}
+
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
     list-style: none;
 }
 
-.portfolio .menu nav {
-    position: absolute;
-    right: 0;
+.duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+article,
+.grade li {
+    background: #641010;
+    border: 1px solid #8a4141;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.grade li {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 10px;
-    width: 180px;
-    padding: 18px;
-    background: #262626;
-    border-radius: 15px;
-    box-shadow: 6px 6px 12px #280101,
-                -6px -6px 12px #690505;
 }
 
-/* BOTÕES DO PORTFÓLIO */
-.portfolio .pill {
-    display: inline-block;
-    padding: 7px 25px;
-    border-radius: 30px;
-    background: #f6f1f1;
+article img,
+.grade img,
+.vazio {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.grade img {
+    margin-bottom: 0;
+}
+
+.grade .pill {
+    margin-top: auto;
+}
+
+section > .pill {
+    margin-top: 24px;
+}
+
+.vazio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #b98c8c;
     color: #4d0303;
     font-size: 13px;
-    font-weight: bold;
-    box-shadow: 5px 5px 10px #280101,
-                -5px -5px 10px #690505;
+    font-weight: 700;
 }
 
-/* CAPA */
-.portfolio .capa {
-    position: relative;
-    padding: 0 3%;
+.meta {
+    font-size: 12px;
+    color: #d5aaaa;
+    margin: 10px 0 14px;
 }
 
-.portfolio .capa h1 {
-    position: relative;
-    z-index: 1;
-    margin: 0;
-    font-family: "Prata", serif;
-    font-size: 19vw;
-    font-weight: 400;
-    line-height: .9;
-    color: white;
+
+.barra-item {
+    margin-bottom: 14px;
 }
 
-.portfolio .capa img {
-    position: absolute;
-    top: 18%;
-    right: 4%;
-    width: 32%;
-    height: 75%;
-    object-fit: cover;
-    border-radius: 15px;
-    box-shadow: 10px 10px 20px #280101,
-                -10px -10px 20px #690505;
-}
-
-.portfolio .botoes {
+.barra-topo {
     display: flex;
-    gap: 15px;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+progress {
+    width: 100%;
+    height: 10px;
+}
+
+
+.caixa-form {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 28px;
+    background: #641010;
+    border: 1px solid #8a4141;
+    border-radius: 16px;
+}
+
+.grupo {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 10px;
+    border: 1px solid #8a4141;
+    background: #4d0303;
+    color: #ffffff;
+}
+
+button,
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #f6f1f1;
+    color: #4d0303;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+}
+
+.link-voltar {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+    color: #d5aaaa;
+    text-align: center;
+}
+
+.tabela-area {
     padding: 40px 4%;
 }
 
-/* CONTEÚDO */
-.portfolio .conteudo {
-    padding: 35px 4%;
-}
-
-.portfolio h2 {
-    margin-bottom: 25px;
-    font-size: 40px;
-}
-
-.portfolio h3 {
-    margin: 20px 0 12px;
-    font-size: 22px;
-}
-
-.portfolio h4 {
-    margin: 10px 0;
-    font-size: 16px;
-}
-
-.portfolio p {
-    font-size: 13px;
-}
-
-/* CARDS DO PORTFÓLIO */
-.portfolio .grade {
+table {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.portfolio article {
-    padding: 22px;
+    grid-template-columns: repeat(4, 1fr);
     background: #641010;
-    border: none;
-    border-radius: 18px;
-    box-shadow: 8px 8px 16px #280101,
-                -8px -8px 16px #700808;
-    transition: .3s;
+    border: 1px solid #8a4141;
 }
 
-.portfolio article:hover {
-    transform: translateY(-5px);
+thead {
+    display: contents;
 }
 
-.portfolio article img,
-.portfolio .vazio {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 12px;
+th,
+td {
+    padding: 12px;
+    border: 1px solid #8a4141;
+    text-align: left;
+    font-size: 14px;
 }
 
-.portfolio .vazio {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #b98c8c;
-    color: #4d0303;
+th {
+    background: #360202;
 }
 
-.portfolio article .pill {
-    margin-top: 15px;
-}
-
-/* COLUNAS E HABILIDADES */
-.portfolio .colunas {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-}
-
-.portfolio label {
-    display: flex;
-    justify-content: space-between;
-    margin: 15px 0;
-}
-
-.portfolio progress {
-    appearance: none;
-    width: 100%;
-    height: 10px;
-    border: none;
-    border-radius: 15px;
-    background: #300202;
-    box-shadow: inset 4px 4px 8px #200101,
-                inset -4px -4px 8px #510606;
-}
-
-.portfolio progress::-webkit-progress-bar {
-    background: #300202;
-    border-radius: 15px;
-}
-
-.portfolio progress::-webkit-progress-value {
-    background: #b98c8c;
-    border-radius: 15px;
-}
-
-.portfolio progress::-moz-progress-bar {
-    background: #b98c8c;
-    border-radius: 15px;
-}
-
-/* FAIXAS */
-.portfolio .faixa {
-    margin: 0;
-    padding: 50px 4%;
-    background: #262626;
-}
-
-.portfolio .faixa.clara {
-    background: #f6f1f1;
-    color: #4d0303;
-}
-
-/* TABLET */
-@media (min-width: 601px) and (max-width: 1024px) {
+@media (max-width: 768px) {
     header {
         flex-direction: column;
+        align-items: flex-start;
     }
 
-    .menu-lista {
-        justify-content: center;
-    }
-
-    .login {
-        gap: 20px;
-    }
-
-    .marca {
-        width: 220px;
-        height: 220px;
-    }
-
-    .portfolio header {
-        flex-direction: row;
-    }
-
-    .portfolio section {
-        min-height: auto;
-    }
-
-    .portfolio .grade {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .portfolio .colunas {
-        gap: 25px;
-    }
-
-    .portfolio .capa h1 {
-        font-size: 17vw;
-    }
-}
-
-/* CELULAR */
-@media (max-width: 600px) {
-    header {
-        flex-direction: column;
-        padding: 15px;
-    }
-
-    .menu-lista {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        text-align: center;
-    }
-
-    main {
-        margin: 25px auto;
-        padding: 20px;
-    }
-
-    .login {
-        flex-direction: column;
-        width: 90%;
-        padding: 20px 0;
-    }
-
-    .marca {
-        width: 100%;
-        height: 100px;
-    }
-
-    .login main {
-        width: 100%;
-    }
-
-    th, td {
-        padding: 8px;
-        font-size: 13px;
-    }
-
-    .portfolio section {
-        min-height: auto;
-    }
-
-    .portfolio header {
-        flex-direction: row;
-        padding: 15px 4%;
-    }
-
-    .portfolio .nome {
-        font-size: 19px;
-        padding-right: 60px;
-    }
-
-    .portfolio .capa h1 {
-        font-size: 17vw;
-    }
-
-    .portfolio .capa img {
-        position: static;
-        display: block;
-        width: 70%;
-        height: 250px;
-        margin: 20px 0 0 auto;
-    }
-
-    .portfolio .botoes {
-        padding: 25px 4%;
-    }
-
-    .portfolio .grade,
-    .portfolio .colunas {
+    .capa,
+    .grade,
+    .duas-colunas {
         grid-template-columns: 1fr;
     }
 
-    .portfolio .conteudo {
-        padding: 25px 5%;
-    }
-
-    .portfolio h2 {
-        font-size: 30px;
-    }
-
-    .portfolio .colunas {
-        gap: 20px;
+    .capa h1 {
+        font-size: 44px;
     }
 }
